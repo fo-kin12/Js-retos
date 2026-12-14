@@ -26,3 +26,24 @@ totalPiezas += cantidadVeinteMil;
 const cantidadDiezMil = Math.floor(restante / billeteDiezMil);
 restante %= billeteDiezMil;
 totalPiezas += cantidadDiezMil;
+
+const cantidadCincoMil = Math.floor(restante / billeteCincoMil);
+restante %= billeteCincoMil;
+totalPiezas += cantidadCincoMil;
+
+const cantidadDosMil = Math.floor(restante / billeteDosMil);
+restante %= billeteDosMil;
+totalPiezas += cantidadDosMil;
+
+const cantidadMil = Math.floor(restante / monedaMil);
+restante %= monedaMil;
+totalPiezas += cantidadMil;
+
+console.log(`100.000 x${cantidadCienMil}
+50.000 x${cantidadCincuentaMil}
+20.000 x${cantidadVeinteMil}
+10.000 x${cantidadDiezMil}
+5.000 x${cantidadCincoMil}
+2.000 x${cantidadDosMil}
+1.000 x${cantidadMil}
+Total de piezas: ${totalPiezas}`);
