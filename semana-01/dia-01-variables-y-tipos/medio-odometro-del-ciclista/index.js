@@ -9,3 +9,5 @@ const horasDecimales = minutos / minutosPorHora;
 const velocidadKmH = Math.round((km / horasDecimales) * 10) / 10;
 const resumen = `Recorrido: ${km} km (${millas} mi) | Duración: ${horas} h ${minutosRestantes} min | Velocidad: ${velocidadKmH} km/h`;
 console.log(resumen);
+
+

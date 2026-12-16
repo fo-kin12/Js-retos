@@ -2,7 +2,7 @@
 
 Un club de ciclismo de Medellín registra cada salida con dos datos: los kilómetros recorridos y la duración en minutos. Quiere un pequeño programa que convierta esos datos en un resumen legible para sus miembros.
 
-## objetico
+## objetivo
 
 - Transformar datos numéricos crudos en un resumen legible usando variables, operadores y template literals.
 
